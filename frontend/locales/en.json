@@ -1,0 +1,9 @@
+{
+    "patient_intake_form": "Patient Intake Form",
+    "date_of_birth": "Date of Birth:",
+    "gender": "Gender:",
+    "ethnicity": "Ethnicity:",
+    "postcode": "Postcode:",
+    "symptoms": "Symptoms (free text):",
+    "submit": "Submit"
+}

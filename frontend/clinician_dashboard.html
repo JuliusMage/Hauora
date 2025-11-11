@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinician Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="clinician_dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Clinician Triage Review</h1>
+        <div id="triage-queue">
+            <!-- Triage cases will be dynamically loaded here -->
+        </div>
+    </div>
+
+    <!-- Override Rationale Modal -->
+    <div id="override-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Override Triage Level</h2>
+            <form id="override-form">
+                <input type="hidden" id="override-case-id">
+                <label for="new-triage-level">New Triage Level:</label>
+                <select id="new-triage-level" required>
+                    <option value="Red">Red</option>
+                    <option value="Orange">Orange</option>
+                    <option value="Yellow">Yellow</option>
+                    <option value="Green">Green</option>
+                </select>
+                <label for="rationale">Rationale:</label>
+                <textarea id="rationale" rows="4" required></textarea>
+                <button type="submit">Submit Override</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="clinician_dashboard.js"></script>
+</body>
+</html>

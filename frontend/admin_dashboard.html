@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin_dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Admin Analytics</h1>
+        <div class="dashboard-grid">
+            <div class="metric-card">
+                <h2>Average Wait Time</h2>
+                <p id="avg-wait-time">-- minutes</p>
+            </div>
+            <div class="metric-card">
+                <h2>Queue Length</h2>
+                <p id="queue-length">-- patients</p>
+            </div>
+            <div class="metric-card">
+                <h2>Override Rate</h2>
+                <p id="override-rate">--%</p>
+            </div>
+        </div>
+        <div class="chart-container">
+            <h2>Triage Level Distribution</h2>
+            <canvas id="triage-distribution-chart"></canvas>
+        </div>
+    </div>
+    <script src="admin_dashboard.js"></script>
+</body>
+</html>

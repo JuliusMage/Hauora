@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Intake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="language-selector">
+            <button id="lang-en">English</button>
+            <button id="lang-mi">te reo Māori</button>
+        </div>
+        <h1 data-i18n="patient_intake_form">Patient Intake Form</h1>
+        <form id="intake-form">
+            <label for="dob" data-i18n="date_of_birth">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="gender" data-i18n="gender">Gender:</label>
+            <input type="text" id="gender" name="gender">
+
+            <label for="ethnicity" data-i18n="ethnicity">Ethnicity:</label>
+            <input type="text" id="ethnicity" name="ethnicity">
+
+            <label for="postcode" data-i18n="postcode">Postcode:</label>
+            <input type="text" id="postcode" name="postcode">
+
+            <label for="symptoms" data-i18n="symptoms">Symptoms (free text):</label>
+            <textarea id="symptoms" name="symptoms" rows="5" required></textarea>
+
+            <button type="submit" data-i18n="submit">Submit</button>
+        </form>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
